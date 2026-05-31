@@ -1,0 +1,12 @@
+legacy_field,salesforce_object,salesforce_field,transformation_applied,notes
+legacy_id,Account/Contact,Legacy_Id__c,trim,Custom external-id field kept for traceability back to the legacy system
+company_name,Account,Name,"trim, collapse spaces, fix casing",Account = the company in B2B CRM
+contact_first_name,Contact,FirstName,"trim, title case",
+contact_last_name,Contact,LastName,"trim, title case",Required on Contact in Salesforce
+email,Contact,Email,"trim, lowercase, validate format",Invalid formats blanked and flagged in Email_Issue
+phone,Account,Phone,strip to digits keep leading +,Multiple legacy formats normalized
+country,Account,BillingCountry,standardized via reference map,27 legacy spellings -> 6 canonical countries
+country,Account,BillingCountryCode,derived ISO code,Added field not present in legacy source
+industry,Account,Industry,"trim, fix casing",Should map to a Salesforce picklist in real org
+annual_revenue_eur,Account,AnnualRevenue,"parse k-notation, strip to integer","'4509k' -> 4509000"
+created_date,Account,Created_Date__c,coerce to ISO YYYY-MM-DD,Custom field; 4 legacy date formats unified

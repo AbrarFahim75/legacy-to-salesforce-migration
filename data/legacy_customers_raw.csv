@@ -1,0 +1,441 @@
+legacy_id,company_name,contact_first_name,contact_last_name,email,phone,country,industry,annual_revenue_eur,created_date
+CUST-1299,WILO SYSTEMS B.V.,Lukas,Schmidt,lukas.schmidt@wilo.com,(748) 5588489,italy,energy,4509k,14/03/2021
+CUST-1253,Wartsila Service GmbH & Co. KG,Sofia,Hoffmann,sofia.hoffmann@wartsila.com,+49 746 3966618,italy,Manufacturing,366317,14/03/2021
+CUST-1174,SEW Motors S.r.l.,Emma,Fischer,  emma.fischer@sew.com  ,+49 209 3273137,DE,Logistics,22344719,
+CUST-1257,grundfos pumps se,Lara,Schmidt,lara.schmidt@grundfos.com,+49-316-1367643,DK,Marine,3053k,2021-03-14
+CUST-1167,Lenze Drives S.r.l.,Lena,Wolf,lena.wolf@lenze.com,8005703878,germany,HVAC,,2021.03.14
+CUST-1111,Beiersdorf Plant B.V.,Sofia,Schmidt,sofia.schmidt@beiersdorf.com,2798795078,U.K.,,,2021-03-14
+CUST-1102,Vestas Components AG,Mara,Becker,mara.becker@vestas.com,,DK,Automotive,1123k,
+CUST-1266,  Festo Automation B.V. ,Emma,Klein,emma.klein@festo.com,6374757843,Germany,Automotive,4335k,March 14 2021
+CUST-1084,Continental Cold SE,Jonas,Klein,jonas.klein@continental.com,(523) 6686328,Italy,Logistics,27966592,
+CUST-1089,Aurubis Metals SE,Mara,Wolf,mara.wolf@aurubis.com,+49 261 7208460,France,Automotive,,2021-03-14
+CUST-1206,STILL GMBH LTD,Jan,Hoffmann,jan.hoffmannstill.com,(899) 5509119,germany,manufacturing,2020064,2021.03.14
+CUST-1080,Wartsila Service GmbH & Co. KG,Emma,Weber,emma.weber@wartsila.com,+49 212 1432519,Denmark,Automotive,16017319,2021-03-14
+CUST-1109,Schaeffler North GmbH,Paul,Wagner,PAUL.WAGNER@SCHAEFFLER.COM,+49-526-4142605,DK,manufacturing,,March 14 2021
+CUST-1234,Elbe A/S,Paul,Neumann,paul.neumann@elbe.com,+49-371-2529023,Italy,Logistics,12457168,2021.03.14
+CUST-1421,Wilo Systems B.V.,Max,Klein,MAX.KLEIN@WILO.COM,(334) 1538552,netherlands,Logistics,,March 14 2021
+CUST-1114,  Grundfos Pumps A/S ,Mara,Wolf,mara.wolf@grundfos.com,09424027557,U.K.,Automotive,6935229,2021.03.14
+CUST-1429,Bosch Cooling B.V.,Max,Klein,max.klein@bosch.com,+49-134-1635269,Great Britain,Energy,,2021-03-14
+CUST-1418,ThyssenKrupp Drives B.V.,Lukas,Schmidt,,(963) 7044627,italy,Refrigeration,3840k,March 14 2021
+CUST-1358,ThyssenKrupp Drives AG,Sofia,Hoffmann,sofia.hoffmann@thyssenkrupp.com,+49 661 7697318,IT,Logistics,3609k,14/03/2021
+CUST-1204,  ABB Hamburg Ltd ,Emma,Mueller,emma.mueller@abb.com,09273606795,UK,Logistics,39405131,
+CUST-1292,Elbe SE,Emma,Mueller,emma.mueller@elbe.com,+49 438 6991787,Netherlands,Energy,2385k,2021-03-14
+CUST-1047,  Still GmbH SE ,Anna,Koch,anna.koch@still.com,+49-600-5031966,netherlands,,,2021.03.14
+CUST-1186,KSB Engineering GmbH & Co. KG,Lara,Wagner,lara.wagner@ksb.com,+49-760-3906397,UK,,,2021.03.14
+CUST-1333,Liebherr Marine SE,Tim,Schulz,tim.schulz@liebherr.com,+49 474 7915632,france,energy,50k,14/03/2021
+CUST-1096,BEIERSDORF PLANT B.V.,Mia,Klein,,(552) 6080483,Great Britain,HVAC,2933k,2021-03-14
+CUST-1110,  ABB Hamburg S.r.l. ,Anna,Wagner,anna.wagner@abb.com,(482) 5255545,England,Automotive,,2021-03-14
+CUST-1403,ThyssenKrupp Drives Ltd,Nora,Wolf,nora.wolf@thyssenkrupp.com,+49 710 7357071,Italy,HVAC,3589k,2021.03.14
+CUST-1159,Aurubis Metals SE,Lena,Wagner,lena.wagner@aurubis.com,04898822384,IT,Automotive,20747869,March 14 2021
+CUST-1357,LENZE DRIVES SE,Sofia,Hoffmann,sofia.hoffmann@lenze.com,(502) 8476199,DE,HVAC,,
+CUST-1251,Rheinmetall Parts B.V.,Felix,Klein,FELIX.KLEIN@RHEINMETALL.COM,03286152035,france,Automotive,2184k,2021.03.14
+CUST-1002,lenze drives a/s,Lena,Wolf,lena.wolf@lenze.com,(928) 1109031,United Kingdom,Marine,46901341,2021.03.14
+CUST-1082,  Vestas Components GmbH ,Paul,Schulz,paul.schulz@vestas.com,+49-511-8151684,United Kingdom,,,2021-03-14
+CUST-1183,Aurubis Metals A/S,Nora,Richter,nora.richter@aurubis.com,(310) 5669851,UK,manufacturing,883k,14/03/2021
+CUST-1304,SEW Motors GmbH & Co. KG,Max,Wagner,max.wagner@sew.com,+49 286 9569884,IT,Automotive,4936k,2021-03-14
+CUST-1317,SEW Motors SE,Mara,Wagner,MARA.WAGNER@SEW.COM,4237919359,DE,Refrigeration,129k,2021.03.14
+CUST-1033,Jungheinrich Logistik SE,Mia,Mueller,MIA.MUELLER@JUNGHEINRICH.COM,,DE,Energy,31935860,
+CUST-1261,Hanseatic S.r.l.,Lena,Wolf,,7872493219,Great Britain,HVAC,,2021-03-14
+CUST-1326,Festo Automation B.V.,Emma,Hoffmann,emma.hoffmann@festo.com,,france,manufacturing,1679k,March 14 2021
+CUST-1169,Airbus Hangar AG,Tim,Schmidt,tim.schmidt@airbus.com,4487655572,France,Automotive,2038144,
+CUST-1165,  Vestas Components A/S ,Tim,Becker,tim.becker@vestas.com,5705080351,Danmark,Energy,710k,2021-03-14
+CUST-1411,beiersdorf plant gmbh & co. kg,Tim,Weber,tim.weber@beiersdorf.com,+49-452-2497994,denmark,Manufacturing,2930k,March 14 2021
+CUST-1081,Siemens Kuehl A/S,Sofia,Wolf,sofia.wolf@siemens.com,(587) 8520810,Netherlands,Refrigeration,39890252,March 14 2021
+CUST-1145,Festo Automation GmbH,Paul,Richter,paul.richter@festo.com,+49-341-2042273,Holland,,20639425,March 14 2021
+CUST-1324,Lufthansa Technik Parts SE,Emma,Neumann,emma.neumann@lufthansa.com,(300) 3446851, Germany ,Marine,,
+CUST-1073,ELBE SE,Finn,Weber,finn.weber@elbe.com,04749906224,Holland,energy,11092389,2021.03.14
+CUST-1416,Elbe GmbH & Co. KG,Tim,Hoffmann,tim.hoffmann@elbe.com,08287422144,United Kingdom,Marine,,March 14 2021
+CUST-1072,Vestas Components GmbH & Co. KG,Emma,Klein,emma.klein@vestas.com,+49 761 1661401,FR,,2289055,14/03/2021
+CUST-1020,Continental Cold SE,Mia,Becker,mia.becker@continental.com,+49 371 7640184,Deutschland,energy,,2021-03-14
+CUST-1041,Wartsila Service A/S,Emma,Neumann,emma.neumannwartsila.com,1191873851,The Netherlands,Automotive,612k,2021-03-14
+CUST-1284,Baltic SE,Nora,Fischer,nora.fischer@baltic.com,4287398370,france,manufacturing,2151k,2021.03.14
+CUST-1224,RHEINMETALL PARTS LTD,Jan,Koch,,+49-157-4902772,UK,Manufacturing,,2021.03.14
+CUST-1236,Beiersdorf Plant A/S,Lukas,Wagner,lukas.wagner@beiersdorf.com,05864953417,UK,manufacturing,334k,March 14 2021
+CUST-1401,Hanseatic AG,Max,Klein,MAX.KLEIN@HANSEATIC,+49 863 2305378,Danmark,Automotive,776k,2021.03.14
+CUST-1059,Lufthansa Technik Parts B.V.,Nora,Mueller,nora.muellerlufthansa.com,8917780932,United Kingdom,Manufacturing,44184841,
+CUST-1209,VESTAS COMPONENTS B.V.,Emma,Mueller,emma.mueller@vestas.com,+49 153 4008898,Italia,Refrigeration,,
+CUST-1383,Bosch Cooling AG,Lukas,Mueller,lukas.mueller@bosch.com,09075818203,FR,Automotive,4354k,March 14 2021
+CUST-1149,Lenze Drives S.r.l.,Lukas,Koch,lukas.koch@lenze.com,+49 122 7642917,italy,Manufacturing,,2021-03-14
+CUST-1420,Grundfos Pumps S.r.l.,Emma,Schmidt,EMMA.SCHMIDT@GRUNDFOS.COM,+49 655 9222379,FR,Marine,36531757,
+CUST-1106,grundfos pumps b.v.,Lukas,Wagner,lukas.wagner@grundfos.com,,Deutschland,manufacturing,,14/03/2021
+CUST-1340,Bosch Cooling A/S,Lena,Schulz,lena.schulz@bosch.com,+49-430-3661058,Italy,Manufacturing,,2021.03.14
+CUST-1066,Aurubis Metals S.r.l.,Sofia,Mueller,sofia.mueller@aurubis.com,+49-738-7668663,denmark,Automotive,45305365,2021.03.14
+CUST-1119,Festo Automation B.V.,Mara,Neumann,mara.neumann@festo.com,6635871470,denmark,Marine,47818700,March 14 2021
+CUST-1275,Wartsila Service A/S,Sofia,Weber,sofia.weber@wartsila.com,(624) 6014930,The Netherlands,Refrigeration,4584k,14/03/2021
+CUST-1319,SEW Motors SE,Max,Wolf,  max.wolf@sew.com  ,(307) 5189194,FR,Automotive,,2021-03-14
+CUST-1178,Schaeffler North B.V.,Lukas,Neumann,lukas.neumann@schaeffler.com,+49 708 2425760,italy,Energy,,March 14 2021
+CUST-1370,Rheinmetall Parts GmbH,Sofia,Weber,sofia.weber@rheinmetall.com,+49-373-4874049,Denmark,Energy,46179149,2021-03-14
+CUST-1437,Lufthansa Technik Parts GmbH & Co. KG,Felix,Wolf,felix.wolflufthansa.com,05808617439,Great Britain,Logistics,28146115,
+CUST-1061,Liebherr Marine GmbH,Felix,Becker,felix.beckerliebherr.com,09612903561,UK,manufacturing,43517061,2021.03.14
+CUST-1091,ThyssenKrupp Drives SE,Paul,Schmidt,paul.schmidt@thyssenkrupp.com,+49 107 4429650,FRANCE,Energy,9259671,2021.03.14
+CUST-1189,Baltic B.V.,Emma,Neumann,emma.neumann@baltic.com,08788404902,United Kingdom,Logistics,6923050,2021-03-14
+CUST-1255,  Bosch Cooling SE ,Anna,Hoffmann,,+49 851 5174559,france,Automotive,,
+CUST-1097,ThyssenKrupp Drives B.V.,Lukas,Schmidt,,+49-984-2514923,italy,Refrigeration,3840k,March 14 2021
+CUST-1413,ABB Hamburg A/S,Paul,Fischer,PAUL.FISCHER@ABB.COM,04298801207,DE,Energy,3926k,14/03/2021
+CUST-1216,Lufthansa Technik Parts SE,Mara,Wolf,mara.wolf@lufthansa.com,+49 150 6013715,NL,Marine,2135883,March 14 2021
+CUST-1153,Elbe GmbH,Lukas,Schulz,,05494931560,GERMANY,Manufacturing,9454339,14/03/2021
+CUST-1160,SEW Motors B.V.,Jan,Neumann,jan.neumann@sew.com,+49-523-1766977,Italy,Energy,,2021.03.14
+CUST-1003,  Rheinmetall Parts A/S ,Jonas,Mueller,jonas.mueller@rheinmetall.com,(718) 5437923,Danmark,,36035658,2021-03-14
+CUST-1361,FESTO AUTOMATION B.V.,Lena,Klein,lena.klein@festo.com,(187) 2885284,germany,Energy,41724768,2021-03-14
+CUST-1325,SEW Motors Ltd,Jan,Becker,jan.becker@sew.com,+49-507-2660521,Danmark,Manufacturing,14509767,2021-03-14
+CUST-1362,  Wartsila Service S.r.l. ,Paul,Schulz,  paul.schulz@wartsila.com  ,+49 650 4554677,France,Refrigeration,17408244,March 14 2021
+CUST-1260,Lenze Drives AG,Paul,Mueller,paul.mueller@lenze.com,(896) 5412305,France,Energy,24069727,14/03/2021
+CUST-1293,Bosch Cooling Ltd,Nora,Hoffmann,nora.hoffmann@bosch,(680) 7115185,The Netherlands,Logistics,11367206,14/03/2021
+CUST-1354,SCHAEFFLER NORTH B.V.,Lukas,Schulz,lukas.schulz@schaeffler.com,+49 696 5191903,Denmark,energy,6217648,March 14 2021
+CUST-1298,schaeffler north gmbh,Jan,Hoffmann,jan.hoffmann@schaeffler.com,01645435176,FR,Manufacturing,1743k,2021.03.14
+CUST-1213,Festo Automation GmbH & Co. KG,Jonas,Koch,jonas.koch@festo.com,07062044933,France,Marine,15939482,2021.03.14
+CUST-1295,Liebherr Marine SE,Emma,Weber,emma.weber@liebherr.com,1782265001,United Kingdom,Refrigeration,305k,March 14 2021
+CUST-1400,Schaeffler North AG,Max,Weber,max.weber@schaeffler.com,+49 956 9164301,netherlands,HVAC,2715k,2021-03-14
+CUST-1071,Grundfos Pumps A/S,Paul,Schmidt,paul.schmidt@grundfos.com,8021822825,U.K.,,1935k,2021.03.14
+CUST-1389,Lufthansa Technik Parts AG,Felix,Richter,felix.richter@lufthansa.com,(822) 6276424,denmark,energy,27824316,14/03/2021
+CUST-1392,Festo Automation GmbH,Anna,Becker,anna.becker@festo.com,01896591674,Italy,Manufacturing,4314k,2021.03.14
+CUST-1314,Siemens Kuehl A/S,Lara,Hoffmann,  lara.hoffmann@siemens.com  ,1152151205,DE,Refrigeration,4630k,2021.03.14
+CUST-1414,  Wartsila Service B.V. ,Paul,Schulz,paul.schulz@wartsila.com,+49 100 7027124,United Kingdom,Refrigeration,,
+CUST-1431,schaeffler north gmbh,Jan,Hoffmann,JAN.HOFFMANN@SCHAEFFLER.COM,01645435176,FR,Manufacturing,1743k,2021.03.14
+CUST-1344,Grundfos Pumps S.r.l.,Emma,Schmidt,emma.schmidt@grundfos.com,+49 655 9222379,FR,Marine,36531757,
+CUST-1440,Lenze Drives AG,Mara,Weber,mara.weber@lenze.com,(711) 6101462,Denmark,HVAC,4792k,2021-03-14
+CUST-1423,Lufthansa Technik Parts S.r.l.,Max,Klein,max.klein@lufthansa.com,+49 239 2420416,Danmark,Refrigeration,,
+CUST-1023,ThyssenKrupp Drives Ltd,Mia,Fischer,MIA.FISCHER@THYSSENKRUPP.COM,,UK,Logistics,,2021.03.14
+CUST-1076,Vestas Components Ltd,Nora,Wolf,nora.wolfvestas.com,+49 146 1624315,France,,,March 14 2021
+CUST-1321,MAN Marine A/S,Sofia,Schmidt,sofia.schmidt@man.com,06146826541,IT,Marine,1036k,March 14 2021
+CUST-1098,Airbus Hangar SE,Nora,Neumann,nora.neumann@airbus.com,02542038068,France,Automotive,740k,14/03/2021
+CUST-1181,Airbus Hangar AG,Tim,Schulz,tim.schulz@airbus.com,+49 426 2126998,denmark,manufacturing,2860k,2021-03-14
+CUST-1377,Liebherr Marine GmbH & Co. KG,Lara,Wolf,lara.wolf@liebherr.com,8863866974,Netherlands,HVAC,,14/03/2021
+CUST-1287,STILL GMBH GMBH,Mara,Mueller,MARA.MUELLER@STILL.COM,1724819259,Netherlands,Logistics,3745k,
+CUST-1070,Festo Automation A/S,Paul,Klein,paul.klein@festo.com,4094342306,netherlands,,7207379,March 14 2021
+CUST-1265,siemens kuehl s.r.l.,Jan,Neumann,jan.neumann@siemens.com,4671483456,Deutschland,Marine,,
+CUST-1280,Bosch Cooling B.V.,Max,Klein,max.klein@bosch.com,(717) 4296204,Great Britain,Energy,,2021-03-14
+CUST-1016,ABB Hamburg Ltd,Finn,Weber,finn.weber@abb.com,(177) 8434500,IT,Refrigeration,464k,March 14 2021
+CUST-1042,beiersdorf plant gmbh & co. kg,Lena,Schmidt,lena.schmidt@beiersdorf.com,02174656838,germany,energy,1424k,March 14 2021
+CUST-1191,Rheinmetall Parts B.V.,Lukas,Richter,lukas.richter@rheinmetall.com,2726430006,DK,energy,19466825,March 14 2021
+CUST-1154,Lufthansa Technik Parts Ltd,Mia,Fischer,mia.fischer@lufthansa.com,06334708481,france,energy,4610k,14/03/2021
+CUST-1433,ABB Hamburg S.r.l.,Lena,Becker,lena.becker@abb.com,09795687895,Italy,Logistics,496k,March 14 2021
+CUST-1107,Hanseatic S.r.l.,Sofia,Neumann,,+49 181 1318832,The Netherlands,Marine,36879629,2021-03-14
+CUST-1246,Lenze Drives GmbH & Co. KG,Anna,Schulz,anna.schulz@lenze.com,+49 108 4754238, Germany ,energy,47881204,
+CUST-1309,KSB Engineering Ltd,Sofia,Wagner,sofia.wagner@ksb.com,+49-678-7134489,Netherlands,Logistics,3435k,March 14 2021
+CUST-1430,FESTO AUTOMATION B.V.,Lena,Klein,LENA.KLEIN@FESTO.COM,(187) 2885284,germany,Energy,41724768,2021-03-14
+CUST-1026,Grundfos Pumps GmbH & Co. KG,Sofia,Fischer,sofia.fischer@grundfos.com,+49 522 1415846,Great Britain,Automotive,27679602,14/03/2021
+CUST-1163,  Rheinmetall Parts GmbH & Co. KG ,Mara,Wolf,mara.wolf@rheinmetall.com,+49-482-2014184,FR,HVAC,,2021-03-14
+CUST-1009,MAN Marine Ltd,Jonas,Klein,jonas.klein@man.com,+49 400 8294150,United Kingdom,Manufacturing,2207k,14/03/2021
+CUST-1029,MAN Marine B.V.,Finn,Hoffmann,finn.hoffmann@man.com,2187462506,Germany,Energy,413k,
+CUST-1231,MAN MARINE A/S,Mia,Weber,,+49-195-6669869,Germany,HVAC,32445917,14/03/2021
+CUST-1203,Elbe GmbH,Lena,Schmidt,lena.schmidt@elbe.com,(393) 9406206,DE,Logistics,,March 14 2021
+CUST-1184,Grundfos Pumps Ltd,Nora,Mueller,nora.mueller@grundfos.com,+49-754-6258048,NL,HVAC,,2021.03.14
+CUST-1064,ABB Hamburg SE,Nora,Hoffmann,NORA.HOFFMANN@ABB.COM,4924918527,Great Britain,Logistics,2656k,
+CUST-1365,  Elbe GmbH ,Nora,Koch,nora.koch@elbe.com,04126596369,DK,Marine,2890k,2021.03.14
+CUST-1426,  Grundfos Pumps S.r.l. ,Anna,Weber,,08977145971,UK,HVAC,1306k,
+CUST-1127,Baltic A/S,Lara,Richter,lara.richter@baltic.com,2636493461,DE,Automotive,12789550,March 14 2021
+CUST-1105,Liebherr Marine AG,Jonas,Wolf,jonas.wolf@liebherr.com,3798538325,Italia,Marine,,
+CUST-1245,  Siemens Kuehl A/S ,Paul,Schmidt,paul.schmidt@siemens.com,8984595669,Netherlands,Energy,45529358,
+CUST-1391,Rheinmetall Parts Ltd,Jan,Wolf,jan.wolf@rheinmetall,(992) 2648387,Danmark,Refrigeration,,2021-03-14
+CUST-1117,Grundfos Pumps GmbH & Co. KG,Mara,Richter,mara.richter@grundfos.com,+49 765 5675638,The Netherlands,manufacturing,1789014,March 14 2021
+CUST-1025,ABB Hamburg Ltd,Sofia,Schmidt,sofia.schmidt@abb.com,9811669324,denmark,Energy,2094k,2021-03-14
+CUST-1367,Wartsila Service A/S,Mara,Wolf,mara.wolf@wartsila.com,09934815608,IT,HVAC,10300822,March 14 2021
+CUST-1306,Continental Cold S.r.l.,Jonas,Mueller,jonas.mueller@continental.com,6521020136,GERMANY,Logistics,35083795,2021-03-14
+CUST-1332,Jungheinrich Logistik Ltd,Jan,Schulz,jan.schulzjungheinrich.com,+49-814-3970181,Holland,,42398882,March 14 2021
+CUST-1004,ABB Hamburg SE,Tim,Richter,,3335855124,netherlands,Energy,6828091,
+CUST-1034,Liebherr Marine A/S,Lara,Schulz,lara.schulz@liebherr.com,(105) 2788238,UK,Energy,11853555,2021-03-14
+CUST-1328,Siemens Kuehl A/S,Finn,Klein,,+49 265 6765079,france,Automotive,2436k,2021.03.14
+CUST-1012,MAN Marine SE,Finn,Fischer,finn.fischer@man.com,07877264956,England,Refrigeration,,14/03/2021
+CUST-1397,SEW Motors Ltd,Sofia,Richter,sofia.richter@sew.com,(816) 6541983,DK,Automotive,,2021-03-14
+CUST-1158,Continental Cold SE,Lena,Neumann,lena.neumann@continental.com,4406086650,Germany,Manufacturing,1606k,2021-03-14
+CUST-1192,Jungheinrich Logistik Ltd,Finn,Schmidt,finn.schmidtjungheinrich.com,+49 986 3226183,germany,Automotive,16663117,14/03/2021
+CUST-1256,Lenze Drives GmbH,Felix,Mueller,felix.mueller@lenze.com,+49-845-9728991,U.K.,Automotive,29152780,
+CUST-1157,Vestas Components AG,Mia,Klein,mia.klein@vestas.com,(194) 9986473,NL,Energy,3508564,March 14 2021
+CUST-1019,Lenze Drives AG,Mara,Weber,mara.weber@lenze.com,+49 340 7774229,Denmark,HVAC,4792k,2021-03-14
+CUST-1371,still gmbh b.v.,Jan,Wolf,jan.wolf@still.com,+49 585 3307080,IT,Energy,,2021.03.14
+CUST-1368,Wartsila Service GmbH & Co. KG,Lena,Klein,lena.klein@wartsila.com,+49 307 3317095,IT,Refrigeration,,March 14 2021
+CUST-1264,Grundfos Pumps A/S,Jonas,Wagner,jonas.wagner@grundfos.com,(494) 9023619,NL,Marine,1135k,2021-03-14
+CUST-1194,Wartsila Service S.r.l.,Mara,Wolf,mara.wolf@wartsila.com,(970) 2062512,United Kingdom,Logistics,,
+CUST-1399,liebherr marine a/s,Nora,Wagner,NORA.WAGNER@LIEBHERR.COM,02629092903,DE,Automotive,14024625,
+CUST-1262,Beiersdorf Plant SE,Jonas,Becker,jonas.becker@beiersdorf.com,,United Kingdom,Marine,2697076,2021.03.14
+CUST-1277,SEW Motors Ltd,Finn,Klein,finn.klein@sew.com,+49 113 9769953,England,Logistics,484k,2021-03-14
+CUST-1225,Continental Cold GmbH & Co. KG,Mia,Wolf,mia.wolf@continental.com,,DK,HVAC,,March 14 2021
+CUST-1188,SEW Motors SE,Anna,Neumann,anna.neumann@sew.com,+49 650 5843084,Denmark,,4107k,March 14 2021
+CUST-1156,Siemens Kuehl Ltd,Max,Fischer,max.fischer@siemens,+49-574-1966769,Great Britain,Logistics,,
+CUST-1220,Continental Cold Ltd,Max,Klein,max.klein@continental.com,,England,Logistics,,March 14 2021
+CUST-1434,Wartsila Service A/S,Emma,Neumann,emma.neumannwartsila.com,+49 724 2483883,The Netherlands,Automotive,612k,2021-03-14
+CUST-1241,MAN Marine Ltd,Mia,Neumann,mia.neumann@man.com,9782647814,Netherlands,Energy,2511k,
+CUST-1250,Lufthansa Technik Parts S.r.l.,Max,Klein,max.klein@lufthansa.com,(619) 6036433,Danmark,Refrigeration,,
+CUST-1116,  Grundfos Pumps S.r.l. ,Anna,Weber,,08977145971,UK,HVAC,1306k,
+CUST-1384,Grundfos Pumps GmbH & Co. KG,Jan,Schulz,JAN.SCHULZ@GRUNDFOS.COM,,denmark,Manufacturing,1016k,14/03/2021
+CUST-1248,ThyssenKrupp Drives B.V.,Jan,Mueller,jan.mueller@thyssenkrupp.com,+49 982 5645358,France,energy,1278k,14/03/2021
+CUST-1388,Schaeffler North B.V.,Anna,Fischer,anna.fischer@schaeffler.com,4622110870,france,energy,2141995,March 14 2021
+CUST-1218,Jungheinrich Logistik GmbH,Emma,Mueller,  emma.mueller@jungheinrich.com  ,(761) 8439543,France,manufacturing,,
+CUST-1393,nordwind se,Lena,Hoffmann,lena.hoffmann@nordwind.com,+49-426-8400692,U.K.,energy,10070744,2021-03-14
+CUST-1396,Continental Cold AG,Mia,Fischer,mia.fischer@continental.com,,Holland,,6577209,
+CUST-1228,Hanseatic AG,Max,Klein,max.klein@hanseatic,+49 863 2305378,Danmark,Automotive,776k,2021.03.14
+CUST-1301,Lenze Drives AG,Felix,Fischer,felix.fischer@lenze.com,+49 253 4135756,denmark,HVAC,1019k,14/03/2021
+CUST-1152,Jungheinrich Logistik SE,Lara,Fischer,lara.fischer@jungheinrich,,FRANCE,Logistics,,14/03/2021
+CUST-1318,  Vestas Components B.V. ,Lara,Klein,lara.klein@vestas.com,05876265911,Netherlands,HVAC,1547k,14/03/2021
+CUST-1345,MAN Marine GmbH & Co. KG,Felix,Mueller,felix.mueller@man.com,06547159129,England,Refrigeration,,March 14 2021
+CUST-1242,beiersdorf plant ag,Finn,Richter,  finn.richter@beiersdorf.com  ,(943) 7831185,Holland,Refrigeration,510k,14/03/2021
+CUST-1347,  Wartsila Service AG ,Jonas,Mueller,jonas.mueller@wartsila.com,+49 282 1524686,Italia,,,March 14 2021
+CUST-1185,Grundfos Pumps AG,Paul,Richter,paul.richter@grundfos.com,+49 344 6123426,IT,Automotive,1208k,
+CUST-1311,BALTIC GMBH,Mia,Neumann,mia.neumann@baltic.com,(105) 2528212,denmark,,,2021-03-14
+CUST-1330,AURUBIS METALS A/S,Lena,Weber,,09998938740,France,Manufacturing,,2021-03-14
+CUST-1346,Grundfos Pumps AG,Mia,Wolf,mia.wolf@grundfos.com,04964185480,UK,,1312k,2021.03.14
+CUST-1125,ThyssenKrupp Drives A/S,Jan,Fischer,,01613652149,france,,31218185,March 14 2021
+CUST-1207,Lenze Drives S.r.l.,Mara,Schulz,,09793799805,DE,energy,4751k,2021-03-14
+CUST-1214,airbus hangar ltd,Mia,Schulz,mia.schulz@airbus.com,+49 239 2828260,Italia,Marine,30219913,
+CUST-1331,MAN Marine A/S,Mara,Klein,MARA.KLEIN@MAN.COM,+49-390-8434998,UK,Marine,,2021-03-14
+CUST-1374,ABB Hamburg S.r.l.,Lena,Becker,lena.becker@abb.com,09475796850,Italy,Logistics,496k,March 14 2021
+CUST-1291,Bosch Cooling SE,Felix,Weber,FELIX.WEBER@BOSCH.COM,+49-217-4042682,IT,HVAC,3699937,March 14 2021
+CUST-1179,HANSEATIC A/S,Mia,Neumann,mia.neumannhanseatic.com,(327) 9567725,Great Britain,Refrigeration,,
+CUST-1077,Rheinmetall Parts A/S,Tim,Klein,tim.klein@rheinmetall.com,(524) 2661307,italy,HVAC,,2021.03.14
+CUST-1049,baltic gmbh & co. kg,Mia,Mueller,mia.mueller@baltic.com,+49-383-9801946,FR,manufacturing,,2021.03.14
+CUST-1170,Vestas Components GmbH & Co. KG,Lara,Wagner,lara.wagner@vestas.com,(187) 5955645,netherlands,manufacturing,,
+CUST-1215,Baltic Ltd,Lena,Schulz,lena.schulz@baltic.com,(192) 3644347,U.K.,energy,,14/03/2021
+CUST-1011,  Grundfos Pumps AG ,Lukas,Fischer,lukas.fischer@grundfos.com,(170) 9937326,NL,Marine,3943k,14/03/2021
+CUST-1282,  Wartsila Service B.V. ,Paul,Schulz,paul.schulz@wartsila.com,6384690350,United Kingdom,Refrigeration,,
+CUST-1046,MAN Marine A/S,Nora,Richter,nora.richter@man.com,04324050766,IT,Automotive,17387736,March 14 2021
+CUST-1052,Airbus Hangar AG,Mara,Fischer,mara.fischer@airbus.com,(710) 4786401,U.K.,Logistics,30283513,March 14 2021
+CUST-1385,Airbus Hangar B.V.,Finn,Schmidt,finn.schmidt@airbus.com,+49-317-1189536,Great Britain,energy,17123670,2021.03.14
+CUST-1356,Beiersdorf Plant A/S,Tim,Wagner,tim.wagnerbeiersdorf.com,(888) 4803691,DE,HVAC,,2021.03.14
+CUST-1118,Wilo Systems Ltd,Emma,Neumann,  emma.neumann@wilo.com  ,+49-726-5791184,United Kingdom,,,2021-03-14
+CUST-1021,Festo Automation SE,Jonas,Mueller,jonas.muellerfesto.com,4572154126,England,Automotive,19175180,March 14 2021
+CUST-1088,Jungheinrich Logistik Ltd,Anna,Weber,anna.weber@jungheinrich.com,,france,Marine,,14/03/2021
+CUST-1335,Bosch Cooling GmbH & Co. KG,Lara,Fischer,lara.fischer@bosch.com,+49 948 7347794,italy,manufacturing,2012k,March 14 2021
+CUST-1094,Baltic AG,Lara,Koch,lara.koch@baltic.com,+49 447 4717362,denmark,Marine,4231k,2021-03-14
+CUST-1024,Beiersdorf Plant S.r.l.,Felix,Wolf,felix.wolf@beiersdorf.com,,Danmark,Marine,36663944,March 14 2021
+CUST-1286,Liebherr Marine A/S,Lena,Klein,  lena.klein@liebherr.com  ,+49-948-8302077,germany,manufacturing,,
+CUST-1349,Aurubis Metals Ltd,Lukas,Richter,lukas.richter@aurubis.com,,Italia,Energy,,14/03/2021
+CUST-1015,Jungheinrich Logistik S.r.l.,Finn,Wagner,,,Italia,Automotive,,14/03/2021
+CUST-1270,Airbus Hangar SE,Paul,Koch,paul.koch@airbus.com,(449) 7095875,England,Energy,2769k,March 14 2021
+CUST-1404,MAN Marine A/S,Mara,Klein,MARA.KLEIN@MAN.COM,(192) 4650919,UK,Marine,,2021-03-14
+CUST-1175,Wartsila Service SE,Paul,Hoffmann,paul.hoffmann@wartsila,+49 507 6354241,IT,,38696604,
+CUST-1369,Siemens Kuehl B.V.,Jonas,Weber,jonas.weber@siemens,1306346688,Netherlands,Logistics,27648638,2021.03.14
+CUST-1268,  Elbe Ltd ,Max,Hoffmann,MAX.HOFFMANN@ELBE.COM,07587352484,Italia,Energy,5340231,March 14 2021
+CUST-1138,Lufthansa Technik Parts Ltd,Paul,Schmidt,,(552) 5302415,NL,Energy,13610554,March 14 2021
+CUST-1408,Airbus Hangar S.r.l.,Emma,Wolf,emma.wolf@airbus.com,+49-300-4450430,U.K.,,3824k,2021-03-14
+CUST-1322,Festo Automation SE,Anna,Klein,anna.kleinfesto.com,+49 470 5357055,Netherlands,energy,15964139,March 14 2021
+CUST-1373,Continental Cold GmbH,Mia,Wagner,mia.wagner@continental.com,9461711620,FRANCE,Energy,34859545,2021-03-14
+CUST-1341,SEW Motors GmbH,Lena,Hoffmann,  lena.hoffmann@sew.com  ,+49-215-4958849,france,Automotive,1061176,March 14 2021
+CUST-1210,  ThyssenKrupp Drives S.r.l. ,Mara,Koch,  mara.koch@thyssenkrupp.com  ,(677) 6098752,Holland,Energy,3066k,
+CUST-1375,RHEINMETALL PARTS AG,Mara,Wolf,mara.wolf@rheinmetall.com,08123270069,italy,Automotive,,
+CUST-1308,Continental Cold GmbH,Emma,Fischer,emma.fischer@continental.com,+49 691 9766777,Great Britain,Manufacturing,1732k,2021.03.14
+CUST-1235,Siemens Kuehl S.r.l.,Emma,Schulz,emma.schulz@siemens.com,+49 677 2034137,Italy,manufacturing,2866k,
+CUST-1409,  Rheinmetall Parts GmbH & Co. KG ,Mara,Wolf,MARA.WOLF@RHEINMETALL.COM,+49-482-2014184,FR,HVAC,,2021-03-14
+CUST-1336,Airbus Hangar Ltd,Paul,Klein,paul.klein@airbus.com,+49 286 3292170,france,,41505119,March 14 2021
+CUST-1258,Wilo Systems GmbH,Lukas,Richter,lukas.richter@wilo.com,+49-120-1809249,france,Logistics,,March 14 2021
+CUST-1315,Grundfos Pumps A/S,Lena,Schulz,lena.schulz@grundfos.com,+49 516 9493265,NL,manufacturing,33817111,2021-03-14
+CUST-1208,  Vestas Components SE ,Lukas,Schmidt,lukas.schmidt@vestas.com,2534002466,France,Manufacturing,,2021.03.14
+CUST-1398,SEW Motors GmbH & Co. KG,Jan,Schulz,jan.schulz@sew.com,06883137316,DE,Logistics,47984055,March 14 2021
+CUST-1387,SEW Motors GmbH & Co. KG,Sofia,Schulz,sofia.schulz@sew.com,06496622207, Germany ,Logistics,508k,2021.03.14
+CUST-1217,Aurubis Metals AG,Jonas,Schulz,jonas.schulzaurubis.com,(112) 2034637,UK,Energy,8822151,2021.03.14
+CUST-1104,Vestas Components S.r.l.,Lena,Hoffmann,lena.hoffmann@vestas.com,04919437374,The Netherlands,Marine,13451487,2021-03-14
+CUST-1263,  KSB Engineering GmbH ,Jonas,Neumann,jonas.neumannksb.com,+49 762 3860721,France,,2247k,2021-03-14
+CUST-1123,Liebherr Marine Ltd,Sofia,Klein,sofia.kleinliebherr.com,+49-756-3829240,U.K.,HVAC,1452k,March 14 2021
+CUST-1126,Rheinmetall Parts GmbH & Co. KG,Tim,Wagner,tim.wagner@rheinmetall.com,+49 208 6353876,Holland,manufacturing,,14/03/2021
+CUST-1198,Still GmbH GmbH & Co. KG,Finn,Wolf,FINN.WOLF@STILL.COM,+49 191 2718442,Netherlands,Automotive,20132685,14/03/2021
+CUST-1342,Baltic S.r.l.,Anna,Schmidt,anna.schmidt@baltic,+49 889 2501223,IT,,2822k,2021-03-14
+CUST-1285,Nordwind GmbH,Nora,Schulz,nora.schulz@nordwind.com,,U.K.,manufacturing,4457k,2021-03-14
+CUST-1364,Jungheinrich Logistik Ltd,Jonas,Schmidt,jonas.schmidt@jungheinrich.com,03367387106,france,manufacturing,4020k,March 14 2021
+CUST-1352,Beiersdorf Plant SE,Mia,Richter,  mia.richter@beiersdorf.com  ,08845262908,FRANCE,,,2021-03-14
+CUST-1101,ThyssenKrupp Drives AG,Mia,Weber,mia.weber@thyssenkrupp.com,04701305857,Great Britain,Marine,14424226,14/03/2021
+CUST-1232,continental cold b.v.,Lukas,Mueller,  lukas.mueller@continental.com  ,+49-813-5450404,IT,energy,,
+CUST-1085,  Wartsila Service S.r.l. ,Tim,Weber,tim.weber@wartsila.com,,france,Automotive,,March 14 2021
+CUST-1312,MAN Marine GmbH,Mara,Richter,mara.richter@man.com,+49 510 9741022,Danmark,HVAC,1485k,
+CUST-1247,Grundfos Pumps Ltd,Lena,Schulz,lena.schulz@grundfos.com,,Italia,Automotive,4914k,2021.03.14
+CUST-1069,elbe gmbh & co. kg,Max,Schulz,max.schulz@elbe.com,+49-570-5283671,Great Britain,,,2021-03-14
+CUST-1343,hanseatic s.r.l.,Jonas,Weber,jonas.weber@hanseatic.com,(907) 6827024,NL,,,
+CUST-1278,BOSCH COOLING LTD,Paul,Klein,,+49 903 5951637,NL,Refrigeration,2218044,2021-03-14
+CUST-1010,LENZE DRIVES SE,Paul,Klein,paul.klein@lenze.com,6529897858, Germany ,HVAC,,2021-03-14
+CUST-1239,SCHAEFFLER NORTH GMBH & CO. KG,Jonas,Wagner,jonas.wagner@schaeffler.com,8762681144,Great Britain,HVAC,2393k,2021.03.14
+CUST-1001,LIEBHERR MARINE SE,Emma,Fischer,emma.fischerliebherr.com,+49-858-2458591,Germany,Manufacturing,,14/03/2021
+CUST-1164,ABB Hamburg Ltd,Anna,Schmidt,anna.schmidt@abb.com,(614) 8223819,Great Britain,Marine,839k,14/03/2021
+CUST-1168,NORDWIND LTD,Lara,Mueller,LARA.MUELLER@NORDWIND.COM,+49-954-7528964,DK,Refrigeration,3194k,14/03/2021
+CUST-1435,Wartsila Service SE,Jan,Wagner,jan.wagner@wartsila.com,+49-784-2309997,NL,Marine,1124k,14/03/2021
+CUST-1128,Festo Automation AG,Jan,Schmidt,jan.schmidt@festo.com,+49-346-4609524,Italia,Manufacturing,3441709,March 14 2021
+CUST-1351,Baltic B.V.,Lara,Koch,lara.koch@baltic.com,7148432510,DK,Automotive,36965333,
+CUST-1427,SEW Motors Ltd,Jan,Becker,JAN.BECKER@SEW.COM,5073316405,Danmark,manufacturing,3708k,14/03/2021
+CUST-1115,ThyssenKrupp Drives S.r.l.,Felix,Wolf,,+49-990-6914963,italy,Logistics,,
+CUST-1279,Continental Cold Ltd,Lara,Fischer,,04907502088,FR,Automotive,,2021.03.14
+CUST-1422,MAN Marine Ltd,Jonas,Klein,JONAS.KLEIN@MAN.COM,+49 400 8294150,United Kingdom,Manufacturing,2207k,14/03/2021
+CUST-1187,LUFTHANSA TECHNIK PARTS S.R.L.,Tim,Schmidt,tim.schmidt@lufthansa.com,+49-675-9479842,Italy,Logistics,45999215,
+CUST-1425,  Schaeffler North B.V. ,Sofia,Schmidt,sofia.schmidtschaeffler.com,06658550515,Great Britain,Manufacturing,1449k,2021.03.14
+CUST-1037,VESTAS COMPONENTS AG,Mia,Koch,MIA.KOCH@VESTAS.COM,(810) 3563646,Holland,manufacturing,27891313,March 14 2021
+CUST-1283,ABB Hamburg SE,Mara,Hoffmann,mara.hoffmann@abb.com,+49 439 7053183,Great Britain,HVAC,3940k,2021-03-14
+CUST-1307,Still GmbH S.r.l.,Max,Neumann,max.neumann@still.com,07032639417,Great Britain,energy,,2021.03.14
+CUST-1053,KSB Engineering AG,Lukas,Richter,  lukas.richter@ksb.com  ,+49-316-5440025,netherlands,Marine,1473k,2021-03-14
+CUST-1276,Bosch Cooling GmbH & Co. KG,Tim,Klein,tim.klein@bosch.com,02829453929,Danmark,Automotive,47720964,March 14 2021
+CUST-1227,Still GmbH GmbH & Co. KG,Max,Klein,max.klein@still.com,+49 401 3136551,U.K.,Manufacturing,47160989,March 14 2021
+CUST-1055,Jungheinrich Logistik SE,Jonas,Koch,jonas.koch@jungheinrich.com,,denmark,Marine,4924k,March 14 2021
+CUST-1406,MAN Marine SE,Jan,Weber,JAN.WEBER@MAN.COM,+49 490 1211652,Italy,Energy,,2021-03-14
+CUST-1221,Vestas Components B.V.,Lara,Neumann,lara.neumann@vestas.com,+49 452 9428760,France,energy,12117239,March 14 2021
+CUST-1074,Aurubis Metals GmbH & Co. KG,Nora,Mueller,NORA.MUELLER@AURUBIS.COM,7927667458,Netherlands,Refrigeration,24596748,2021-03-14
+CUST-1056,ThyssenKrupp Drives Ltd,Nora,Wolf,nora.wolf@thyssenkrupp.com,06129284509,Italy,HVAC,3589k,2021.03.14
+CUST-1394,Nordwind B.V.,Jonas,Fischer,jonas.fischer@nordwind.com,+49-821-5752443,England,Marine,2600k,2021.03.14
+CUST-1274,Lufthansa Technik Parts GmbH & Co. KG,Felix,Wolf,felix.wolflufthansa.com,04966399642,Great Britain,Logistics,28146115,
+CUST-1202,Elbe GmbH & Co. KG,Tim,Hoffmann,tim.hoffmann@elbe.com,05307130603,United Kingdom,Marine,,March 14 2021
+CUST-1103,  Rheinmetall Parts S.r.l. ,Felix,Wolf,felix.wolf@rheinmetall.com,8364985095,DK,HVAC,,March 14 2021
+CUST-1252,Festo Automation AG,Lukas,Klein,  lukas.klein@festo.com  ,02227403346,Deutschland,Logistics,,14/03/2021
+CUST-1036,Festo Automation SE,Nora,Becker,nora.becker@festo.com,08969745959,denmark,Energy,,2021.03.14
+CUST-1381,Hanseatic Ltd,Felix,Weber,felix.weber@hanseatic.com,7093976601,Deutschland,HVAC,,2021.03.14
+CUST-1092,Baltic GmbH & Co. KG,Finn,Weber,finn.weber@baltic.com,,Deutschland,Manufacturing,29324201,2021-03-14
+CUST-1410,liebherr marine b.v.,Emma,Schmidt,EMMA.SCHMIDT@LIEBHERR.COM,+49-113-4502044,italy,manufacturing,31460917,March 14 2021
+CUST-1133,Wartsila Service Ltd,Finn,Richter,finn.richter@wartsila.com,+49-804-1447065,France,energy,4788k,14/03/2021
+CUST-1031,Jungheinrich Logistik Ltd,Lara,Wolf,  lara.wolf@jungheinrich.com  ,+49-780-7361002,Italia,Marine,41356506,
+CUST-1171,STILL GMBH B.V.,Lara,Hoffmann,,04158461429,FR,energy,,14/03/2021
+CUST-1199,Liebherr Marine GmbH,Mara,Koch,mara.koch@liebherr,+49-459-4574477,FR,Marine,,2021-03-14
+CUST-1360,Elbe B.V.,Finn,Wagner,finn.wagner@elbe.com,(708) 1406123, Germany ,Marine,3672k,14/03/2021
+CUST-1438,MAN Marine Ltd,Mia,Neumann,mia.neumann@man.com,04398063478,Netherlands,Energy,2511k,
+CUST-1288,KSB Engineering AG,Lara,Klein,lara.klein@ksb.com,(733) 2060950,Netherlands,HVAC,3104584,March 14 2021
+CUST-1038,Festo Automation A/S,Lena,Wagner,lena.wagner@festo.com,8121327691,Italy,HVAC,,2021.03.14
+CUST-1083,Wartsila Service Ltd,Mara,Weber,mara.weber@wartsila.com,08296455706,UK,HVAC,35655066,March 14 2021
+CUST-1412,Siemens Kuehl A/S,Lara,Hoffmann,  lara.hoffmann@siemens.com  ,5133140029,DE,Refrigeration,4630k,2021.03.14
+CUST-1166,  Elbe S.r.l. ,Lara,Koch,,02752387242,italy,Logistics,2763k,2021-03-14
+CUST-1219,Hanseatic GmbH,Lara,Schulz,lara.schulz@hanseatic.com,4624602338,denmark,energy,,2021-03-14
+CUST-1142,Hanseatic Ltd,Jonas,Hoffmann,jonas.hoffmann@hanseatic.com,6369286475,DE,Marine,33887139,14/03/2021
+CUST-1233,  Schaeffler North B.V. ,Sofia,Schmidt,sofia.schmidtschaeffler.com,+49 943 9058573,Great Britain,Manufacturing,1449k,2021.03.14
+CUST-1039,ThyssenKrupp Drives SE,Max,Schulz,max.schulz@thyssenkrupp.com,+49-498-6639317,italy,Logistics,48648989,14/03/2021
+CUST-1240,  KSB Engineering S.r.l. ,Jan,Richter,jan.richter@ksb.com,,The Netherlands,Automotive,,
+CUST-1151,WILO SYSTEMS B.V.,Sofia,Klein,sofia.klein@wilo.com,+49 502 9872505, Germany ,Energy,283088,
+CUST-1417,beiersdorf plant gmbh & co. kg,Tim,Weber,tim.weber@beiersdorf.com,07783909338,denmark,Manufacturing,2930k,March 14 2021
+CUST-1376,Schaeffler North Ltd,Nora,Mueller,nora.mueller@schaeffler.com,(828) 3751363,FR,manufacturing,985k,
+CUST-1057,Continental Cold GmbH,Mara,Fischer,mara.fischer@continental.com,(375) 1674975,Netherlands,Marine,4301k,
+CUST-1095,lenze drives gmbh & co. kg,Tim,Hoffmann,tim.hoffmann@lenze,+49-302-3910830,UK,manufacturing,11938075,March 14 2021
+CUST-1290,LIEBHERR MARINE GMBH & CO. KG,Tim,Schmidt,,07107611593,Danmark,manufacturing,1770k,2021.03.14
+CUST-1193,  Schaeffler North S.r.l. ,Finn,Wagner,finn.wagner@schaeffler.com,08872561871,france,energy,46670770,
+CUST-1067,liebherr marine ag,Lukas,Richter,lukas.richter@liebherr.com,(394) 4816586,FRANCE,Logistics,6656406,14/03/2021
+CUST-1045,KSB Engineering GmbH & Co. KG,Sofia,Wagner,sofia.wagner@ksb.com,03769111742,The Netherlands,HVAC,,2021-03-14
+CUST-1062,Lenze Drives S.r.l.,Finn,Schulz,finn.schulz@lenze.com,4924197911,france,Refrigeration,9210919,
+CUST-1063,Wartsila Service Ltd,Anna,Becker,anna.becker@wartsila.com,7759214801,U.K.,,36193530,2021.03.14
+CUST-1112,Still GmbH GmbH,Paul,Fischer,paul.fischer@still.com,04236202210,Italy,Refrigeration,,14/03/2021
+CUST-1030,  Nordwind A/S ,Lena,Hoffmann,lena.hoffmann@nordwind.com,+49-438-6266630,England,manufacturing,2510k,2021.03.14
+CUST-1048,Vestas Components B.V.,Paul,Klein,paul.klein@vestas.com,05356549757,IT,,18230893,14/03/2021
+CUST-1013,  Elbe SE ,Max,Richter,max.richter@elbe.com,,Netherlands,Manufacturing,630k,14/03/2021
+CUST-1018,ksb engineering ltd,Sofia,Fischer,,(853) 2022698,FRANCE,Manufacturing,3414995,March 14 2021
+CUST-1099,Hanseatic GmbH & Co. KG,Nora,Koch,nora.koch@hanseatic.com,(496) 7858012,denmark,HVAC,,2021.03.14
+CUST-1129,Lufthansa Technik Parts GmbH,Paul,Koch,paul.koch@lufthansa.com,(370) 7136730,FRANCE,Automotive,,March 14 2021
+CUST-1146,still gmbh se,Paul,Hoffmann,paul.hoffmannstill.com,(256) 8633275,Netherlands,HVAC,3456k,March 14 2021
+CUST-1113,ThyssenKrupp Drives AG,Mia,Becker,mia.becker@thyssenkrupp.com,5098377556,Netherlands,Logistics,22802362,
+CUST-1180,Grundfos Pumps GmbH,Sofia,Hoffmann,sofia.hoffmann@grundfos.com,(187) 2947320,italy,Marine,23425940,
+CUST-1419,Jungheinrich Logistik B.V.,Lukas,Neumann,LUKAS.NEUMANNJUNGHEINRICH.COM,,Denmark,Refrigeration,,14/03/2021
+CUST-1054,Siemens Kuehl S.r.l.,Nora,Wolf,NORA.WOLF@SIEMENS.COM,(823) 5743227,Deutschland,,4826792,March 14 2021
+CUST-1269,Festo Automation AG,Nora,Hoffmann,nora.hoffmann@festo.com,01182722069,Deutschland,Manufacturing,,2021-03-14
+CUST-1382,Wartsila Service A/S,Mara,Neumann,,+49 582 3257303,The Netherlands,energy,22142810,March 14 2021
+CUST-1211,  Beiersdorf Plant A/S ,Sofia,Schmidt,sofia.schmidt@beiersdorf.com,7511160974,DK,Manufacturing,3132k,2021.03.14
+CUST-1353,ThyssenKrupp Drives GmbH,Sofia,Becker,SOFIA.BECKER@THYSSENKRUPP.COM,,United Kingdom,energy,4238k,March 14 2021
+CUST-1035,ABB Hamburg S.r.l.,Nora,Weber,nora.weber@abb.com,7096323376,Denmark,,41164401,March 14 2021
+CUST-1005,Liebherr Marine SE,Tim,Hoffmann,tim.hoffmann@liebherr.com,+49-799-2197935,NL,Marine,,
+CUST-1006,Wilo Systems B.V.,Max,Klein,max.klein@wilo.com,(334) 1538552,netherlands,Logistics,,March 14 2021
+CUST-1281,Siemens Kuehl A/S,Lara,Schmidt,lara.schmidt@siemens.com,,Denmark,,,14/03/2021
+CUST-1161,abb hamburg gmbh & co. kg,Finn,Becker,FINN.BECKER@ABB.COM,06835122665,England,Automotive,4052k,
+CUST-1395,ABB Hamburg S.r.l.,Sofia,Schmidt,,,Italy,Logistics,4933k,
+CUST-1173,AURUBIS METALS A/S,Felix,Klein,felix.klein@aurubis.com,+49 374 9273246,UK,Marine,29220630,2021.03.14
+CUST-1267,BALTIC A/S,Jan,Hoffmann,jan.hoffmann@baltic.com,,IT,Marine,33978065,14/03/2021
+CUST-1100,Baltic GmbH & Co. KG,Paul,Becker,paul.becker@baltic.com,+49 244 6869018,Great Britain,Logistics,4924k,2021-03-14
+CUST-1302,KSB Engineering S.r.l.,Jan,Klein,jan.klein@ksb.com,,Netherlands,Manufacturing,4748k,14/03/2021
+CUST-1124,  Aurubis Metals AG ,Lukas,Schmidt,lukas.schmidt@aurubis.com,+49-690-5440189,U.K.,HVAC,28006665,March 14 2021
+CUST-1237,LENZE DRIVES S.R.L.,Sofia,Mueller,sofia.mueller@lenze.com,+49 316 4233407,England,Logistics,,14/03/2021
+CUST-1201,Jungheinrich Logistik A/S,Lena,Wolf,,09125015476,NL,manufacturing,4142k,March 14 2021
+CUST-1300,Wilo Systems AG,Tim,Richter,tim.richter@wilo.com,03289663280,FRANCE,Automotive,3999k,2021-03-14
+CUST-1131,  Grundfos Pumps GmbH ,Lara,Koch,lara.kochgrundfos.com,04418948107,DK,Marine,,2021.03.14
+CUST-1051,SEW Motors GmbH,Mia,Weber,mia.weber@sew.com,02162096280,italy,manufacturing,,14/03/2021
+CUST-1137,Still GmbH B.V.,Mia,Schulz,mia.schulz@still.com,+49 838 5587856,FRANCE,HVAC,45457350,
+CUST-1139,Still GmbH SE,Jonas,Richter,jonas.richter@still.com,+49-643-4786141,NL,Manufacturing,6774171,
+CUST-1172,KSB Engineering AG,Jonas,Schmidt,jonas.schmidtksb.com,7126443037,italy,Manufacturing,19635544,2021-03-14
+CUST-1140,Baltic GmbH & Co. KG,Anna,Koch,anna.koch@baltic.com,09998980915,FR,Energy,19326688,2021-03-14
+CUST-1334,Grundfos Pumps S.r.l.,Anna,Wolf,anna.wolf@grundfos.com,(109) 8221506,The Netherlands,HVAC,109k,2021.03.14
+CUST-1313,Festo Automation GmbH,Paul,Fischer,paul.fischer@festo.com,+49-815-4886793,germany,Manufacturing,2009k,2021-03-14
+CUST-1222,Vestas Components S.r.l.,Lukas,Neumann,lukas.neumann@vestas.com,+49 338 3678059,DE,Energy,4421k,2021-03-14
+CUST-1182,Jungheinrich Logistik GmbH & Co. KG,Felix,Koch,felix.koch@jungheinrich.com,(573) 4889890,DK,Marine,12558214,2021-03-14
+CUST-1405,schaeffler north gmbh,Jan,Hoffmann,jan.hoffmann@schaeffler.com,(751) 1003092,FR,Manufacturing,1743k,2021.03.14
+CUST-1363,Aurubis Metals GmbH,Lara,Richter,,,Denmark,Manufacturing,3233k,2021.03.14
+CUST-1050,Siemens Kuehl GmbH,Sofia,Becker,sofia.becker@siemens.com,+49-814-3118618,Netherlands,,150k,2021.03.14
+CUST-1022,Still GmbH Ltd,Anna,Klein,anna.kleinstill.com,+49 999 3253031,netherlands,manufacturing,,2021.03.14
+CUST-1355,BOSCH COOLING S.R.L.,Mia,Neumann,mia.neumann@bosch.com,+49-806-2599943,France,energy,2557965,2021-03-14
+CUST-1162,festo automation s.r.l.,Felix,Weber,felix.weber@festo.com,07571985360,Danmark,manufacturing,,
+CUST-1348,liebherr marine b.v.,Emma,Schmidt,emma.schmidt@liebherr.com,+49-113-4502044,italy,manufacturing,31460917,March 14 2021
+CUST-1196,Festo Automation GmbH & Co. KG,Lena,Wolf,lena.wolf@festo.com,,Deutschland,Automotive,16853340,14/03/2021
+CUST-1230,SEW Motors S.r.l.,Lara,Mueller,lara.mueller@sew.com,+49 876 4784650,Italia,manufacturing,,2021.03.14
+CUST-1148,SCHAEFFLER NORTH S.R.L.,Felix,Hoffmann,  felix.hoffmann@schaeffler.com  ,,UK,Refrigeration,29945837,14/03/2021
+CUST-1007,STILL GMBH S.R.L.,Jan,Wagner,jan.wagnerstill.com,(862) 5408072,NL,Logistics,39210231,14/03/2021
+CUST-1223,beiersdorf plant gmbh & co. kg,Tim,Weber,tim.weber@beiersdorf.com,8557019382,denmark,Manufacturing,2930k,March 14 2021
+CUST-1272,HANSEATIC A/S,Sofia,Wolf,sofia.wolf@hanseatic.com,2923025778,denmark,Logistics,,2021.03.14
+CUST-1390,GRUNDFOS PUMPS LTD,Lena,Koch,lena.koch@grundfos.com,1384390648,Italia,,34006729,March 14 2021
+CUST-1135,Still GmbH GmbH,Jan,Wolf,jan.wolf@still.com,6746453426,denmark,,35314174,14/03/2021
+CUST-1436,SEW Motors Ltd,Finn,Klein,finn.klein@sew.com,4191885405,England,Logistics,484k,2021-03-14
+CUST-1200,Baltic A/S,Lara,Hoffmann,lara.hoffmannbaltic.com,+49 383 2413458,Denmark,HVAC,2384k,2021-03-14
+CUST-1350,ABB Hamburg SE,Lena,Koch,lena.koch@abb.com,(671) 7965641,IT,HVAC,3807k,
+CUST-1195,MAN Marine GmbH & Co. KG,Mia,Koch,mia.koch@man.com,,Holland,,,
+CUST-1120,  Vestas Components S.r.l. ,Sofia,Fischer,sofia.fischer@vestas.com,(477) 8841768,germany,Refrigeration,,2021.03.14
+CUST-1273,Baltic S.r.l.,Jonas,Neumann,jonas.neumann@baltic.com,6163258817,Italy,Manufacturing,447k,
+CUST-1366,Grundfos Pumps Ltd,Max,Koch,max.koch@grundfos.com,9997495644,france,Manufacturing,,14/03/2021
+CUST-1155,Liebherr Marine B.V.,Jan,Schmidt,jan.schmidt@liebherr.com,+49 904 9799030,FRANCE,Logistics,27447809,
+CUST-1244,MAN Marine AG,Lara,Klein,LARA.KLEIN@MAN.COM,+49 600 8484373,The Netherlands,,39434866,2021.03.14
+CUST-1205,AURUBIS METALS A/S,Max,Mueller,max.mueller@aurubis.com,+49-156-6189026,Denmark,Marine,153k,14/03/2021
+CUST-1238,  Lufthansa Technik Parts AG ,Mia,Wolf,mia.wolf@lufthansa.com,6656471499,U.K.,Refrigeration,151k,March 14 2021
+CUST-1428,Lenze Drives GmbH,Felix,Mueller,felix.mueller@lenze.com,+49 342 9417612,U.K.,Automotive,29152780,
+CUST-1432,SCHAEFFLER NORTH B.V.,Lukas,Schulz,LUKAS.SCHULZ@SCHAEFFLER.COM,+49 696 5191903,Denmark,energy,6217648,March 14 2021
+CUST-1060,Hanseatic S.r.l.,Jan,Klein,  jan.klein@hanseatic.com  ,6623198037,Danmark,,,2021-03-14
+CUST-1136,Festo Automation Ltd,Tim,Klein,  tim.klein@festo.com  ,+49-352-5680950,U.K.,Energy,2417k,14/03/2021
+CUST-1329,Continental Cold B.V.,Emma,Schulz,emma.schulz@continental.com,+49 561 7945583,FRANCE,Manufacturing,1972k,2021.03.14
+CUST-1028,Wilo Systems Ltd,Mara,Neumann,mara.neumann@wilo.com,+49 795 9996207,Holland,Manufacturing,,March 14 2021
+CUST-1177,LUFTHANSA TECHNIK PARTS S.R.L.,Finn,Klein,finn.klein@lufthansa.com,(358) 3586094,France,Logistics,3728k,
+CUST-1296,Wilo Systems Ltd,Lukas,Koch,lukas.koch@wilo.com,05833493647,UK,Energy,,
+CUST-1108,beiersdorf plant gmbh,Paul,Mueller,paul.mueller@beiersdorf.com,,NL,,,March 14 2021
+CUST-1086,ABB Hamburg B.V.,Jonas,Wagner,jonas.wagner@abb.com,5331863121,U.K.,HVAC,,March 14 2021
+CUST-1327,Liebherr Marine B.V.,Paul,Hoffmann,paul.hoffmann@liebherr.com,8548498243,FR,Logistics,41232278,14/03/2021
+CUST-1372,KSB Engineering GmbH & Co. KG,Lena,Mueller,lena.mueller@ksb.com,+49-987-9219877,DK,,16611383,2021-03-14
+CUST-1226,Grundfos Pumps AG,Lara,Richter,lara.richter@grundfos.com,(261) 8329435,DE,,,March 14 2021
+CUST-1339,MAN Marine SE,Jan,Weber,JAN.WEBER@MAN.COM,+49 490 1211652,Italy,Energy,,2021-03-14
+CUST-1122,Siemens Kuehl GmbH & Co. KG,Lukas,Mueller,lukas.mueller@siemens,+49 826 4782763,denmark,Refrigeration,19112159,14/03/2021
+CUST-1197,Hanseatic AG,Max,Wagner,,+49 588 2307594,Italia,Energy,,2021-03-14
+CUST-1212,Baltic GmbH,Finn,Schulz,finn.schulz@baltic,,DK,Energy,3433k,2021.03.14
+CUST-1386,Lenze Drives B.V.,Anna,Mueller,anna.mueller@lenze.com,(730) 1488508,U.K.,Energy,2818k,
+CUST-1254,BEIERSDORF PLANT AG,Jan,Neumann,jan.neumann@beiersdorf.com,05397767819,DK,,,March 14 2021
+CUST-1079,Jungheinrich Logistik B.V.,Lukas,Neumann,lukas.neumannjungheinrich.com,,Denmark,Refrigeration,,14/03/2021
+CUST-1305,vestas components gmbh,Sofia,Mueller,sofia.mueller@vestas.com,(616) 8042991,italy,HVAC,6512488,March 14 2021
+CUST-1075,MAN Marine Ltd,Nora,Hoffmann,nora.hoffmann@man.com,+49-480-2817745,United Kingdom,,1729375,March 14 2021
+CUST-1044,Baltic GmbH,Jonas,Neumann,jonas.neumann@baltic.com,04792156902,france,Automotive,899071,2021-03-14
+CUST-1176,MAN Marine SE,Jonas,Richter,jonas.richter@man.com,7981451577,Italia,,47587708,2021.03.14
+CUST-1017,Lufthansa Technik Parts A/S,Max,Weber,  max.weber@lufthansa.com  ,+49 510 1983738,Germany,Manufacturing,26250760,2021.03.14
+CUST-1271,Continental Cold AG,Nora,Mueller,NORA.MUELLER@CONTINENTAL.COM,(449) 6958243,Italia,energy,36804892,2021-03-14
+CUST-1093,Wartsila Service A/S,Lara,Wolf,lara.wolf@wartsila.com,(432) 3883553,Great Britain,HVAC,,
+CUST-1424,Festo Automation GmbH & Co. KG,Jonas,Koch,jonas.koch@festo.com,+49-907-8142130,France,Marine,15939482,2021.03.14
+CUST-1121,Wilo Systems A/S,Finn,Neumann,,04242244282,FRANCE,Refrigeration,1101k,March 14 2021
+CUST-1359,Beiersdorf Plant A/S,Lena,Schulz,  lena.schulz@beiersdorf.com  ,+49 730 9795418,denmark,manufacturing,17918210,March 14 2021
+CUST-1439,WILO SYSTEMS B.V.,Sofia,Klein,SOFIA.KLEIN@WILO.COM,+49 502 9872505, Germany ,Energy,283088,
+CUST-1407,Baltic S.r.l.,Jonas,Neumann,JONAS.NEUMANN@BALTIC.COM,6163258817,Italy,Manufacturing,447k,
+CUST-1190,Festo Automation AG,Mara,Schulz,MARA.SCHULZ@FESTO.COM,9306882609,Holland,HVAC,,March 14 2021
+CUST-1229,Festo Automation AG,Lena,Fischer,lena.fischer@festo.com,,DE,,,
+CUST-1338,Rheinmetall Parts A/S,Lena,Hoffmann,lena.hoffmann@rheinmetall.com,+49-480-8779334,Deutschland,Manufacturing,,2021-03-14
+CUST-1078,Bosch Cooling AG,Max,Hoffmann,max.hoffmann@bosch.com,,italy,energy,12787836,2021-03-14
+CUST-1379,Nordwind GmbH,Jan,Koch,jan.koch@nordwind.com,03228981122,italy,,4975k,2021-03-14
+CUST-1303,Rheinmetall Parts GmbH & Co. KG,Sofia,Schmidt,  sofia.schmidt@rheinmetall.com  ,5151312392,France,energy,5804484,March 14 2021
+CUST-1090,Rheinmetall Parts S.r.l.,Mara,Becker,mara.becker@rheinmetall.com,+49 552 7948850,Denmark,Refrigeration,7688163,2021-03-14
+CUST-1310,SEW Motors Ltd,Jan,Becker,jan.becker@sew.com,5073316405,Danmark,manufacturing,3708k,14/03/2021
+CUST-1058,MAN Marine S.r.l.,Jan,Mueller,jan.mueller@man.com,7862754894,denmark,Automotive,27675034,
+CUST-1380,VESTAS COMPONENTS GMBH & CO. KG,Lena,Schmidt,lena.schmidt@vestas.com,1373438977,U.K.,HVAC,40535802,2021-03-14
+CUST-1008,Rheinmetall Parts GmbH,Mara,Neumann,mara.neumann@rheinmetall,+49-263-8082668,Great Britain,Logistics,25660036,March 14 2021
+CUST-1132,Continental Cold Ltd,Lara,Richter,lara.richter@continental.com,06219931180,NL,HVAC,,2021.03.14
+CUST-1141,Beiersdorf Plant GmbH,Max,Koch,max.koch@beiersdorf,9573949245, Germany ,Manufacturing,,2021.03.14
+CUST-1144,Liebherr Marine A/S,Mia,Mueller,  mia.mueller@liebherr.com  ,+49 243 9010350,italy,Energy,508361,14/03/2021
+CUST-1316,Airbus Hangar S.r.l.,Emma,Wolf,emma.wolf@airbus.com,(888) 5081447,U.K.,,3824k,2021-03-14
+CUST-1068,Still GmbH GmbH,Lukas,Hoffmann,lukas.hoffmann@still.com,02495096953,Netherlands,HVAC,,14/03/2021
+CUST-1130,ABB Hamburg A/S,Paul,Mueller,paul.mueller@abb.com,+49 386 2993318,Danmark,manufacturing,26484430,March 14 2021
+CUST-1143,Airbus Hangar S.r.l.,Felix,Wolf,felix.wolf@airbus.com,(114) 6655803,DE,HVAC,,March 14 2021
+CUST-1402,  Vestas Components SE ,Lukas,Schmidt,LUKAS.SCHMIDT@VESTAS.COM,2534002466,France,Manufacturing,,2021.03.14
+CUST-1040,  Continental Cold GmbH ,Lara,Richter,lara.richter@continental.com,+49 987 8746014,United Kingdom,energy,,
+CUST-1259,MAN Marine GmbH,Lena,Wolf,lena.wolf@man.com,+49 778 9729340,IT,HVAC,47074949,2021-03-14
+CUST-1065,STILL GMBH GMBH,Sofia,Schulz,sofia.schulz@still.com,4392683838,italy,,6741538,2021-03-14
+CUST-1043,Aurubis Metals AG,Felix,Becker,felix.becker@aurubis.com,06897296605,France,Energy,4900k,14/03/2021
+CUST-1249,Hanseatic GmbH & Co. KG,Mia,Klein,mia.klein@hanseatic.com,4025352450,Great Britain,Logistics,339k,March 14 2021
+CUST-1147,SEW Motors AG,Max,Klein,max.klein@sew.com,4702310346,UK,manufacturing,4536k,14/03/2021
+CUST-1014,MAN Marine GmbH & Co. KG,Lena,Koch,lena.koch@man.com,+49 690 8930103,FRANCE,,,2021-03-14
+CUST-1320,Jungheinrich Logistik GmbH,Anna,Neumann,anna.neumann@jungheinrich.com,4229260100,FRANCE,HVAC,,March 14 2021
+CUST-1378,Siemens Kuehl Ltd,Finn,Becker,finn.becker@siemens.com,+49 395 4031576,France,Marine,78k,2021.03.14
+CUST-1415,Festo Automation GmbH,Paul,Richter,paul.richter@festo.com,(340) 8242984,Holland,,20639425,March 14 2021
+CUST-1150,  KSB Engineering S.r.l. ,Lukas,Mueller,lukas.mueller@ksb.com,(887) 3272119,Netherlands,Logistics,25179646,
+CUST-1337,SEW Motors GmbH,Anna,Weber,,+49 204 5733096,Danmark,,,2021-03-14
+CUST-1027,airbus hangar s.r.l.,Lara,Schmidt,lara.schmidt@airbus.com,+49 571 6866294,France,Energy,243k,14/03/2021
+CUST-1294,Airbus Hangar GmbH & Co. KG,Emma,Hoffmann,emma.hoffmann@airbus.com,05918765307,denmark,energy,,14/03/2021
+CUST-1087,Lenze Drives AG,Jan,Fischer,jan.fischer@lenze.com,+49-217-5673599,DK,Logistics,,March 14 2021
+CUST-1297,Lenze Drives GmbH,Lara,Hoffmann,lara.hoffmann@lenze.com,(925) 3782393,United Kingdom,Marine,,March 14 2021
+CUST-1243,ELBE GMBH,Lara,Weber,lara.weber@elbe.com,+49 305 1966829,netherlands,,3002k,14/03/2021
+CUST-1323,Wartsila Service SE,Jan,Wagner,jan.wagner@wartsila.com,+49 473 7720828,NL,Marine,1124k,14/03/2021
+CUST-1032,ABB Hamburg A/S,Paul,Fischer,paul.fischer@abb.com,04298801207,DE,Energy,3926k,14/03/2021
+CUST-1134,AURUBIS METALS A/S,Jan,Weber,jan.weber@aurubis.com,+49 132 2843740,GERMANY,,,
+CUST-1289,Baltic S.r.l.,Mara,Becker,mara.becker@baltic.com,+49 131 8952193,Holland,Energy,3253k,2021.03.14

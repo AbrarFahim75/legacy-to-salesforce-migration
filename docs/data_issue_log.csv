@@ -1,0 +1,9 @@
+issue_id,object,field,issue_type,example_before,example_after,likely_root_cause,proposed_action,owner
+DQ-001,Account,BillingCountry,Inconsistent values,"'DE' / 'germany' / 'Deutschland' / ' Germany '",Germany (DE),Free-text country entry in legacy system with no picklist,Standardize via country reference map; enforce picklist in Salesforce,Data Owner
+DQ-002,Contact,Email,Invalid format,jan.hoffmannstill.com,(blanked + flagged),No email validation rule in legacy system,Blank invalid emails; add validation rule in Salesforce; request correct emails from business,Business / SME
+DQ-003,Account,Name,Inconsistent casing/whitespace,'  STILL GMBH LTD ',Still Gmbh Ltd,Manual data entry without formatting standards,Trim + normalize casing on load,Data Owner
+DQ-004,Account,Phone,Inconsistent format,'(748) 5588489' / '+49-316-1367643',7485588489 / +493161367643,No format standard across legacy sources,Normalize to digits with optional country code,Data Owner
+DQ-005,Account,AnnualRevenue,Mixed numeric format,'4509k' vs '366317' vs blank,4509000,Some records stored shorthand 'k' notation,Parse k-notation to integer; flag blanks,Finance / SME
+DQ-006,Account,Created_Date__c,Inconsistent date format,'14/03/2021' / '2021.03.14' / 'March 14 2021',2021-03-14,Multiple legacy systems with different locale settings,Coerce all to ISO 8601; blank unparseable,Data Owner
+DQ-007,Account+Contact,(record level),Duplicate records,"Two CUST- ids, same company+contact",1 surviving record,Same customer entered multiple times over years,Dedupe on business key; define survivorship rules with business,Data Owner
+DQ-008,Account,Industry,Missing values,(blank) 11.8% of rows,(flagged for follow-up),Optional field in legacy system,Leave blank; report completeness %; request enrichment if needed,Business / SME
